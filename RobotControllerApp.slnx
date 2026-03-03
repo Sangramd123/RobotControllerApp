@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="RobotController.Core/RobotController.Core.csproj" />
+  <Project Path="RobotController.Tests/RobotController.Tests.csproj" />
+  <Project Path="RobotControllerApp/RobotControllerApp.csproj" />
+</Solution>
