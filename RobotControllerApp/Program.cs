@@ -18,3 +18,8 @@ controller.Execute("LFFFRFFLFFFFRLFFFR");
 
 Console.WriteLine($"Final Position: ({robot.Position.X}, {robot.Position.Y})");
 Console.WriteLine($"Final Direction: {robot.Direction}");
+Console.WriteLine("\nTraversal Path:");
+foreach (var pos in robot.Path)
+{
+    Console.WriteLine(pos);
+}
